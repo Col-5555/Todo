@@ -1,0 +1,115 @@
+/* Style the main container to look like a centered card */
+#main-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background-color: #f0f2f5; /* Light grey background */
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+/* Style the list container (The Card) */
+#todolist {
+    list-style-type: none; /* Removes the bullet points */
+    width: 100%;
+    max-width: 500px;      /* Limits the width on large screens */
+    background-color: white;
+    border-radius: 8px;     /* Rounded corners */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+    padding: 20px;
+    margin-top: 20px;
+}
+
+/* Style the list items for alignment */
+li {
+    display: flex; /* Enables Flexbox layout inside the list item */
+    align-items: center; /* Vertically centers items */
+    justify-content: space-between; /* Pushes checkbox left and button right */
+    padding: 15px; /* Spacing inside the list item */
+    border-bottom: 1px solid #f0f0f0; /* Horizontal divider line */
+    transition: background-color 0.2s; /* Smooth hover effect */
+
+}
+
+/* Hover effect for list items */
+li:hover {
+    background-color: #fafafa;
+}
+
+/* Remove the border from the last item */
+li:last-child {
+    border-bottom: none;
+}
+
+/* 4. Styling the Input Section */
+.input-wrapper {
+    width: 100%;
+    max-width: 500px;
+}
+
+input {
+    width: 100%;
+    padding: 12px 15px;
+    font-size: 16px;
+    border: 2px solid #ddd;
+    border-radius: 5px;
+    outline: none;
+    box-sizing: border-box; /* Ensures padding doesn't break width */
+    transition: border-color 0.3s;
+}
+
+/* When input is focused, change border color */
+input:focus {
+    border-color: #007bff;
+}
+
+/* 5. Styling the Checkbox */
+input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+    margin-right: 15px; /* Space between text and checkbox */
+    accent-color: #007bff; /* Modern browser color for the checkbox */
+}
+
+/* 6. Styling the Remove Button */
+button {
+    background-color: #ff4d4d; /* Red */
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: bold;
+    transition: background-color 0.2s;
+}
+
+button:hover {
+    background-color: #e60000; /* Darker red on hover */
+}
+
+/* Hover effect for list items */
+li:hover {
+    background-color: #fafafa;
+}
+
+
+/* Default styles for active items */
+li span {
+    /* text-decoration: none;    <-- Explicitly remove line-through by default */
+    color: #333;                  /* Make active text dark/black */
+    font-size: 16px;
+    flex-grow: 1;                 /* Ensures text takes up available space */
+}
+
+/* Styles specifically for items that have the 'completed' class */
+li.completed span {
+    text-decoration: line-through;
+    color: #888;
+    font-style: italic;
+}
+
